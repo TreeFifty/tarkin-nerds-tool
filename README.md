@@ -1,5 +1,7 @@
 # Tarkin Nerds Tool
 
+**Made by [TreeFifty](https://github.com/TreeFifty)**
+
 A free, fan-made companion app for **Escape from Tarkov**. It shows where you are, where your tasks are, how to get out, and what your loot is worth. Works for PvP and PvE.
 
 ### [⬇ Download for Windows](../../releases/latest)
@@ -79,4 +81,4 @@ Open an [issue](../../issues) and add a screenshot. Say which map you were on an
 - **Text reader:** [tesseract.js](https://github.com/naptha/tesseract.js), Apache License 2.0
 - **Built with:** [Electron](https://www.electronjs.org)
 
-This app is free and stays free. Escape from Tarkov is a trademark of Battlestate Games.
+Made by [TreeFifty](https://github.com/TreeFifty). This app is free and stays free. Escape from Tarkov is a trademark of Battlestate Games.
