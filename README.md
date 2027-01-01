@@ -20,7 +20,7 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 <img src="screenshots/minimap.png" width="340" alt="The minimap, with a route, two exits and two friends">
 
-**Shows your friends.** One of you makes a code, the others type it in. You see each other on the map, and each other's tasks. A task you share gets its own color. Right-click the map to **ping** a spot for them: Meet here, Enemy, Loot or Look here. Add someone to your **friends list** once, and after that you see when they're online and invite them to your map with one click.
+**Shows your friends.** One of you makes a code, the others type it in. You see each other on the map, and your friends' tasks stand in the list next to it, with their names. A task you share gets its own color. Right-click the map to **ping** a spot for them: Meet here, Enemy, Loot or Look here. Add someone to your **friends list** once, and after that you see when they're online and invite them to your map with one click.
 
 ![Two friends on the map, with the tasks you have in common in orange](screenshots/friends.png)
 
@@ -32,7 +32,9 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 **Tells you which key you need.** A task that needs a key says so at the top, with the key's name. It works the other way too: search for a key, like 314, and see which task it's for.
 
-**Spots what you need while you loot.** Share your game screen, and when you open a container with something from your keep list, the app plays a sound and shows it on the minimap.
+**Spots what you need while you loot.** Share your game screen, and when you open a container with something from your keep list, the app plays a sound and shows it on the minimap. It counts what you pick up too, so once you have enough, it stops telling you.
+
+**Keeps your numbers up to date.** While you share your screen, open your hideout, your skills or your character overview in Tarkov, and the app reads your hideout levels, skill levels, level and XP.
 
 **Shows which ammo beats which armor.** Pick your gun and see every round for it, from best to worst, with the price and who sells it.
 
