@@ -30,6 +30,8 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 **Ticks task steps for you.** Share your game screen, and when Tarkov says a step is done, the app ticks it. It's only marked as done this raid. When you're out, it asks if you made it, and unticks what you lost if you didn't.
 
+**Counts your progress.** Open a task in Tarkov while you share your screen, and the app reads how far you are, like 4 of 5 Scavs.
+
 **Tells you which key you need.** A task that needs a key says so at the top, with the key's name. It works the other way too: search for a key, like 314, and see which task it's for.
 
 **Spots what you need while you loot.** Share your game screen, and when you open a container with something from your keep list, the app plays a sound and shows it on the minimap. It counts what you pick up too, so once you have enough, it stops telling you.
