@@ -42,7 +42,10 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 1. Run the installer. Windows may say **"Windows protected your PC"**, because the app isn't signed. Click **More info**, then **Run anyway**.
 2. The app looks for your Tarkov folders by itself. If it can't find them, you can choose them.
-3. In a raid, press your screenshot key. That's it.
+3. In Tarkov, open **Settings**, then **Controls**, and set the screenshot key to a key you don't use. The standard Print Screen often does nothing until you set it again.
+4. In a raid, press that key. The map shows where you are.
+
+Not showing you? Click **Not showing you?** above the map. It tells you what's wrong.
 
 For the minimap over the game, set Tarkov's screen mode to **Borderless**.
 
@@ -54,7 +57,7 @@ For the minimap over the game, set Tarkov's screen mode to **Borderless**.
 
 ## What it reads, and what it doesn't
 
-- It reads the **names** of your Tarkov screenshots (Tarkov writes your position into them), Tarkov's **log files**, and your **screen** if you choose to share it.
+- It reads the **names** of your Tarkov screenshots (Tarkov writes your position into them), Tarkov's **log files**, which **key** takes screenshots, and your **screen** if you choose to share it.
 - It does **not** read the game's memory, change game files, or press keys for you.
 - Nothing leaves your PC, except your name, map, spot and open tasks while you use Friends, and your account number if you press **Get my numbers**.
 - Friends connect straight to each other, so they could see your internet address. Only give your code to people you trust.
