@@ -20,7 +20,7 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 <img src="screenshots/minimap.png" width="340" alt="The minimap, with a route, two exits and two friends">
 
-**Shows your friends.** One of you makes a code, the others type it in. You see each other on the map, and each other's tasks. A task you share gets its own color. Right-click the map to **ping** a spot for them: Meet here, Enemy, Loot or Look here.
+**Shows your friends.** One of you makes a code, the others type it in. You see each other on the map, and each other's tasks. A task you share gets its own color. Right-click the map to **ping** a spot for them: Meet here, Enemy, Loot or Look here. Add someone to your **friends list** once, and after that you see when they're online and invite them to your map with one click.
 
 ![Two friends on the map, with the tasks you have in common in orange](screenshots/friends.png)
 
@@ -76,7 +76,7 @@ For the minimap over the game, set Tarkov's screen mode to **Borderless**.
 
 - It reads the **names** of your Tarkov screenshots (Tarkov writes your position into them), Tarkov's **log files**, which **key** takes screenshots, and your **screen** if you choose to share it.
 - It does **not** read the game's memory, change game files, or press keys for you.
-- Nothing leaves your PC, except your name, map, spot, pings and open tasks while you use Friends, the pins you send them, and your account number if you press **Get my numbers**.
+- Nothing leaves your PC, except your name, map, spot, pings, invites and open tasks while you use Friends, the pins you send them, that you're online (only for friends on your list, and you can turn it off), and your account number if you press **Get my numbers**.
 - Friends connect straight to each other, so they could see your internet address. Only give your code to people you trust.
 
 **Not made or approved by Battlestate Games.** Nobody can promise how the game's anti-cheat treats any extra program, so use it at your own risk.
