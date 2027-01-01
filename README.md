@@ -2,7 +2,7 @@
 
 **Made by [TreeFifty](https://github.com/TreeFifty)**
 
-A free, fan-made companion app for **Escape from Tarkov**. It shows where you are, where your tasks are, how to get out, and what your loot is worth. Works for PvP and PvE.
+A free, fan-made companion app for **Escape from Tarkov**. It shows where you are, where your tasks are, how to get out, what to keep and what your loot is worth. Works for PvP and PvE.
 
 ### [⬇ Download for Windows](../../releases/latest)
 
@@ -14,15 +14,27 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 **Shows where you are.** Press your screenshot key in a raid and the map jumps to your exact spot, on the right floor.
 
-**Tracks your tasks.** Your map and your active tasks come from Tarkov's log files by themselves. Click a task or an exit and you get a route to it. There's a Kappa tracker too.
+**Tracks your tasks.** Your map and your active tasks come from Tarkov's log files by themselves. Click a task or an exit and you get a route to it. There's a Kappa tracker too. **Bring this** lists the keys and items your tasks on that map need, so you don't forget them at home.
 
 **Puts a minimap over your game.** It stays centered on you and turns with you. Pick a corner, lock it in place, and make it see-through if you like.
 
 <img src="screenshots/minimap.png" width="340" alt="The minimap, with a route, two exits and two friends">
 
-**Shows your friends.** One of you makes a code, the others type it in. You see each other on the map, and each other's tasks. A task you share gets its own color.
+**Shows your friends.** One of you makes a code, the others type it in. You see each other on the map, and each other's tasks. A task you share gets its own color. Right-click the map to **ping** a spot for them: Meet here, Enemy, Loot or Look here.
 
 ![Two friends on the map, with the tasks you have in common in orange](screenshots/friends.png)
+
+**Tells you what to keep.** The keep list has every item your tasks and your hideout still need. Count what you have, and it tells you what's missing.
+
+![The keep list](screenshots/keep.png)
+
+**Spots what you need while you loot.** Share your game screen, and when you open a container with something from your keep list, the app plays a sound and shows it on the minimap.
+
+**Shows which ammo beats which armor.** Pick your gun and see every round for it, from best to worst, with the price and who sells it.
+
+![The ammo chart](screenshots/ammo.png)
+
+**Remembers your own spots.** Right-click the map to pin a stash, loot or a danger spot. You can send your pins to friends.
 
 **Knows what things are worth.** Flea and trader prices for PvP and PvE, the best place to sell, what to pick up, quick flips and hideout crafts. Star an item to follow its price.
 
@@ -54,12 +66,13 @@ For the minimap over the game, set Tarkov's screen mode to **Borderless**.
 | Ctrl + Alt + M | Show or hide the minimap |
 | Ctrl + Alt + L | Lock or unlock it |
 | Ctrl + Alt + T | See-through or solid |
+| Ctrl + Alt + P | Call your friends to your last spot |
 
 ## What it reads, and what it doesn't
 
 - It reads the **names** of your Tarkov screenshots (Tarkov writes your position into them), Tarkov's **log files**, which **key** takes screenshots, and your **screen** if you choose to share it.
 - It does **not** read the game's memory, change game files, or press keys for you.
-- Nothing leaves your PC, except your name, map, spot and open tasks while you use Friends, and your account number if you press **Get my numbers**.
+- Nothing leaves your PC, except your name, map, spot, pings and open tasks while you use Friends, the pins you send them, and your account number if you press **Get my numbers**.
 - Friends connect straight to each other, so they could see your internet address. Only give your code to people you trust.
 
 **Not made or approved by Battlestate Games.** Nobody can promise how the game's anti-cheat treats any extra program, so use it at your own risk.
@@ -68,6 +81,7 @@ For the minimap over the game, set Tarkov's screen mode to **Borderless**.
 
 - Your position is exact at the moment of a screenshot. Between screenshots the app can estimate it from your shared screen, but that's a rough guess.
 - Prices are as fresh as [tarkov.dev](https://tarkov.dev). The app checks for new ones every 2 minutes while the page is open.
+- Loot alerts read the small item names off your shared screen, so they can miss one. Tarkov has to be in English.
 - Some networks block direct connections between friends. The app tells you when that happens.
 - The screenshots here show example data, with prices from October 2026.
 
