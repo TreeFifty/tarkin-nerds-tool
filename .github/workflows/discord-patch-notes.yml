@@ -1,0 +1,63 @@
+# Posts updates/patch-notes.md in the Discord server whenever a new version changes it.
+# The Discord address is kept as a repository secret named DISCORD_PATCH_NOTES. It never stands in a file.
+name: Patch notes to Discord
+
+on:
+  push:
+    branches: [main]
+    paths: [updates/patch-notes.md]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: discord-patch-notes
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      HOOK: ${{ secrets.DISCORD_PATCH_NOTES }}
+    steps:
+      - name: Is Discord set up?
+        id: ready
+        run: |
+          if [ -n "$HOOK" ]; then echo "yes=true" >> "$GITHUB_OUTPUT"
+          else echo "::notice::Nothing posted: the secret DISCORD_PATCH_NOTES isn't set yet."; fi
+      - name: Wait until the update has reached everyone
+        if: steps.ready.outputs.yes && github.event_name == 'push'
+        run: sleep 330
+      - name: Post the notes
+        if: steps.ready.outputs.yes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/contents/updates/patch-notes.md?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw" > notes.md
+          cat > post.py <<'PY'
+          import json, os, re, sys, time, urllib.error, urllib.request
+          hook = os.environ["HOOK"].strip()
+          if not re.fullmatch(r"https://(?:\w+\.)?discord(?:app)?\.com/api/webhooks/\d+/[\w-]+", hook) and not os.environ.get("TEST"):
+              sys.exit("The secret DISCORD_PATCH_NOTES isn't a Discord webhook address. Copy it again in Discord.")
+          # Discord takes 2000 characters a message: longer notes become several, cut between lines
+          parts = [""]
+          for line in open("notes.md", encoding="utf-8").read().strip().split("\n"):
+              if len(parts[-1]) + len(line) > 1900:
+                  parts.append("")
+              parts[-1] += line[:1900] + "\n"
+          for text in parts:
+              body = json.dumps({"content": text.strip(), "username": "Tarkin Nerds Tool",
+                                 "avatar_url": "https://raw.githubusercontent.com/TreeFifty/tarkin-nerds-tool/main/logo.png",
+                                 "allowed_mentions": {"parse": []}}).encode()
+              for go in range(4):
+                  try:
+                      urllib.request.urlopen(urllib.request.Request(hook + "?wait=true", body, {"Content-Type": "application/json", "User-Agent": "TarkinNerdsTool (https://github.com/TreeFifty/tarkin-nerds-tool, 1)"}), timeout=30).read()
+                      break
+                  except urllib.error.HTTPError as e:
+                      if e.code != 429 or go == 3:
+                          sys.exit(f"Discord said no ({e.code}). If you deleted the webhook, make a new one and put its address in the secret.")
+                      time.sleep(5)
+              time.sleep(1)
+          print(f"Posted in {len(parts)} message(s).")
+          PY
+          python3 post.py
