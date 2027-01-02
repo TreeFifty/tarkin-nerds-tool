@@ -1,0 +1,43 @@
+# Puts /price, /ammo and /squad online, and again whenever they change.
+# Two repository secrets: DISCORD_BOT_TOKEN and CLOUDFLARE_API_TOKEN. They never stand in a file.
+name: Discord commands
+
+on:
+  push:
+    branches: [main]
+    paths: [bot/worker.js, bot/deploy.mjs, bot/commands.mjs, .github/workflows/discord-commands.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# the same line as the bot, so the two never write at the same time
+concurrency: discord-bot
+
+jobs:
+  online:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Put them online
+        id: go
+        continue-on-error: true
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: node bot/deploy.mjs "$RUNNER_TEMP/deploy.json"
+      - name: Write down how it went
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone -q --depth 1 -b bot-data "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" d || mkdir -p d
+          rm -rf d/.git; cp "$RUNNER_TEMP/deploy.json" d/deploy.json
+          cd d && git init -q -b bot-data && git add -A
+          git -c user.name="Tarkin Nerds Tool bot" -c user.email="bot@users.noreply.github.com" commit -qm "Data for the Discord bot"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" bot-data
+      - name: Did it work?
+        if: steps.go.outcome == 'failure'
+        run: cat "$RUNNER_TEMP/deploy.json"; exit 1

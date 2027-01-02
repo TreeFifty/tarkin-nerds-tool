@@ -1,0 +1,48 @@
+# The bot in the Discord server: server status, game patches, boss chances, patch notes, milestones, reports from GitHub.
+# The bot's token is kept as a repository secret named DISCORD_BOT_TOKEN. It never stands in a file.
+name: Discord bot
+
+on:
+  schedule:
+    - cron: "3,13,23,33,43,53 * * * *"
+  issues:
+    types: [opened]
+  push:
+    branches: [main]
+    paths: [bot/tick.mjs, bot/data.mjs, .github/workflows/discord-bot.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency: discord-bot
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: What it knew last time
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone -q --depth 1 -b bot-data "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" d || mkdir -p d
+          rm -rf d/.git
+      - name: Look what's new and post it
+        id: tick
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+        run: node bot/tick.mjs d
+      - name: Remember it
+        if: steps.tick.outputs.push == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd d && git init -q -b bot-data && git add -A
+          git -c user.name="Tarkin Nerds Tool bot" -c user.email="bot@users.noreply.github.com" commit -qm "Data for the Discord bot"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" bot-data
