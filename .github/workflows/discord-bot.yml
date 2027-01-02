@@ -9,7 +9,7 @@ on:
     types: [opened]
   push:
     branches: [main]
-    paths: [bot/tick.mjs, bot/data.mjs, .github/workflows/discord-bot.yml]
+    paths: [updates/patch-notes.md, bot/tick.mjs, bot/data.mjs, .github/workflows/discord-bot.yml]
   workflow_dispatch:
 
 permissions:
@@ -21,7 +21,7 @@ concurrency: discord-bot
 jobs:
   look:
     runs-on: ubuntu-latest
-    timeout-minutes: 9
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:

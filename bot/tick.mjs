@@ -52,7 +52,7 @@ if(token){
     const B=await bosses(),text=bossText(B);await post(at("news"),card("Boss chances this week",text,GOLD,{footer:{text:"Numbers from tarkov.dev"}}));S.bossWeek=week;S.boss=B});
 
   // ---- patch notes of the app. Waits until the update has reached everyone, and keeps quiet when somebody posted them already
-  if(at("notes"))await part("notes",async()=>{const C=(await gh("/repos/"+REPO+"/commits?path=updates/update.json&per_page=1"))[0],when=Date.parse(C.commit.committer.date),text=readFileSync("updates/patch-notes.md","utf8").trim(),v=(/\d+\.\d+\.\d+/.exec(text)||[])[0],live=JSON.parse(JSON.parse(readFileSync("updates/update.json","utf8")).data).v;if(!v||v!==live||S.notes===v||now-when<9*6e4)return;
+  if(at("notes"))await part("notes",async()=>{const C=(await gh("/repos/"+REPO+"/commits?path=updates/update.json&per_page=1"))[0],when=Date.parse(C.commit.committer.date),text=readFileSync("updates/patch-notes.md","utf8").trim(),v=(/\d+\.\d+\.\d+/.exec(text)||[])[0],live=JSON.parse(JSON.parse(readFileSync("updates/update.json","utf8")).data).v;if(!v||v!==live||S.notes===v)return;if(now-when<9*6e4){if(E.GITHUB_EVENT_NAME!=="push")return;await wait(9*6e4-(now-when)+5000)}
     const L=await dc("GET","/channels/"+at("notes")+"/messages?limit=5"),last=Math.max(0,...L.map(m=>Date.parse(m.timestamp)));if(last<when){const P=[""];for(const l of text.split("\n")){if(P[P.length-1].length+l.length>1900)P.push("");P[P.length-1]+=l.slice(0,1900)+"\n"}for(const p of P){const id=await post(at("notes"),{content:p.trim()});await dc("POST","/channels/"+at("notes")+"/messages/"+id+"/crosspost").catch(()=>{})}}S.notes=v;push=true});
 
   // ---- somebody reported something on GitHub
