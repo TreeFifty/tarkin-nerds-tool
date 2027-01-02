@@ -2,6 +2,8 @@
 
 **Made by [TreeFifty](https://github.com/TreeFifty)**
 
+© 2026-2027 TreeFifty. All rights reserved. See [COPYRIGHT.md](COPYRIGHT.md).
+
 A free, fan-made companion app for **Escape from Tarkov**. It shows where you are, where your tasks are, how to get out, what to keep and what your loot is worth. Works for PvP and PvE.
 
 ### [⬇ Download for Windows](../../releases/latest)
@@ -39,6 +41,8 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 **Keeps your numbers up to date.** While you share your screen, open your hideout, your skills or your character overview in Tarkov, and the app reads your hideout levels, skill levels, level and XP.
 
 **Shows which ammo beats which armor.** Pick your gun and see every round for it, from best to worst, with the price and who sells it.
+
+**Builds your gun.** Pick any gun and get the parts for the lowest recoil, the best all-round build, the fastest handling or the best value, with the stats, the price and who sells each part. Every Gunsmith task has a list of parts that passes it, too. The builds are worked out from the game's own part data.
 
 ![The ammo chart](screenshots/ammo.png)
 
