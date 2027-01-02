@@ -1,16 +1,14 @@
-**Tarkin Nerds Tool 1.9.0**
+**Tarkin Nerds Tool 1.9.1**
 
-**New**
-- Settings are in groups now. Click one to open it, or search for a setting at the top
-- One switch turns off everything that reads your screen, another one everything for friends and Discord
-- My path: the map draws the way you walked this raid, with times. Click a point to get the way back to it. It has its own on/off button
-- The minimap hides when your raid is over and comes back when the next one loads. "Show minimap" or Ctrl+Alt+M brings it back sooner
-- The minimap can be square or round
-- Your arrow can fade when your last screenshot is old (off at first, in Settings under On the map)
+**New maps**
+- The Labyrinth, with every chamber, trap and key spot
+- Icebreaker, with all its decks. It switches to the deck you're on
+- End of the Line: the labs with the names of the rooms. The other floors have no drawing yet, but your spot, your path and your tasks show there too
 
-**Better**
-- More story steps show on the map, like the cellular tower and the Eye of the World house on Woods
-- Story steps you can do anywhere, like "Eliminate 3 targets on Woods", now stand in a corner of that map
+**Fixed**
+- The minimap sometimes stayed empty for a moment after the map changed
+
+Map drawings: RE3MR (The Labyrinth, Icebreaker) and Mhawon (End of the Line). Thank you!
 
 How to update: restart the app and click Update now
 Made by TreeFifty
