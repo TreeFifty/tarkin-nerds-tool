@@ -14,9 +14,9 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 ### [💬 Join our Discord](https://discord.gg/H3chcuteDF)
 
-### [🌐 Website](https://treefifty.github.io/tarkin-nerds-tool/)
-
 Find a squad, get help, ask for features and see what's new.
+
+### [🌐 Website](https://treefifty.github.io/tarkin-nerds-tool/)
 
 ![The app in action: your spot, a route, your friends, the minimap and a gun build](screenshots/demo.gif)
 
