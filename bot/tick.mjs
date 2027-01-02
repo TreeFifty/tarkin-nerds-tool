@@ -45,7 +45,7 @@ if(token){
 
   // ---- a new patch of the game: the official posts on Steam
   if(at("news"))await part("news",async()=>{const L=await patches();if(!L.length)return;
-    const from=S.news??now/1000-7*86400,T=L.filter(n=>n.date>from).slice(S.news===undefined?-1:-3);for(const n of T)await post(at("news"),{content:"**New from Battlestate: "+cut(n.title,200)+"**\n"+String(n.url).replace(/^http:/,"https:").replace(/\s/g,"%20")});S.news=Math.max(S.news||0,...L.map(n=>n.date))});
+    const from=S.news??now/1000-7*86400,T=L.filter(n=>n.date>from).slice(S.news===undefined?-1:-3);for(const n of T)await post(at("news"),{content:"**New from Battlestate: "+cut(n.title,200)+"**\n"+(n.gid?"https://store.steampowered.com/news/app/3932890/view/"+encodeURIComponent(n.gid):String(n.url).replace(/^http:/,"https:").replace(/\s/g,"%20"))});S.news=Math.max(S.news||0,...L.map(n=>n.date))});
 
   // ---- which boss is where: every Friday at noon in New York, and once at the start
   if(at("news"))await part("bosses",async()=>{const d=new Date(now),week=Math.floor((now/864e5-1)/7);if(S.bossWeek!==undefined&&(S.bossWeek===week||d.getUTCDay()<5&&d.getUTCDay()>0||d.getUTCDay()===5&&d.getUTCHours()<17))return;

@@ -79,5 +79,5 @@ export async function ammo(dir){const C={};
 // boss chances: {map: {boss: [PvP, PvE]}}
 const SKIP=/tutorial|^ground-zero-21$|^night-factory$/;
 export async function bosses(){const out={};for(const[k,mode]of["regular","pve"].entries()){const[m,en]=await Promise.all([json(mode+"/maps"),json(mode+"/maps_en")]);
-  for(const q of Object.values(m.maps)){if(!q||!q.name||SKIP.test(q.normalizedName||""))continue;const n=en[q.name]||q.name,o=out[n]||(out[n]={});for(const b of q.bosses||[]){const c=+b.spawnChance;if(!/^boss|^sectantPriest$/.test(b.mob||"")||!(c>0))continue;const w=b.mob==="bossKnight"?"Goons":b.mob==="sectantPriest"?"Cultists":en[b.mob]||b.mob.replace(/^boss/,"");const v=o[w]||(o[w]=[0,0]);v[k]=Math.max(v[k],Math.round(c*100))}}}
+  for(const q of Object.values(m.maps)){if(!q||!q.name||SKIP.test(q.normalizedName||""))continue;const n=en[q.name]||q.name,o=out[n]||(out[n]={});for(const b of q.bosses||[]){const c=+b.spawnChance;if(!/^boss|^sectantPriest$/.test(b.mob||"")||!(c>0))continue;const w=b.mob==="bossKnight"?"Goons":b.mob==="sectantPriest"?"Cultists":String(en[b.mob]||b.mob.replace(/^boss/,"")).replace(/\s+/g," ").trim();const v=o[w]||(o[w]=[0,0]);v[k]=Math.max(v[k],Math.round(c*100))}}}
   for(const n in out)if(!Object.keys(out[n]).length)delete out[n];if(!Object.keys(out).length)throw Error("no bosses");return out}
