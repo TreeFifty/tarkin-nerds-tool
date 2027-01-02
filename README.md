@@ -131,7 +131,7 @@ Tell us in the [Discord](https://discord.gg/H3chcuteDF), or open an [issue](../.
 ## Credits
 
 - **Map drawings:** [tarkov-dev-svg-maps](https://github.com/the-hideout/tarkov-dev-svg-maps) by Shebuka and contributors, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The colors were changed, and the changed drawings stay under the same license. They may not be used commercially or in cheats.
-- **The Labyrinth and Icebreaker:** maps by [RE3MR](https://reemr.se), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), cut out and placed deck by deck. The changed drawings stay under the same license.
+- **The Labyrinth and Icebreaker:** maps by [RE3MR](https://reemr.se), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), cut out and placed deck by deck. The place names on Terminal are from his map too. The changed drawings stay under the same license.
 - **End of the Line:** floor plan from [Tarkov Raidbook](https://github.com/Mhawon/Tarkov-Raidbook), © 2026 Mhawon, MIT License
 - **Tasks, exits, keys and prices:** [tarkov.dev](https://tarkov.dev)
 - **Story chapters:** the [Escape from Tarkov Wiki](https://escapefromtarkov.fandom.com), CC BY-NC-SA
