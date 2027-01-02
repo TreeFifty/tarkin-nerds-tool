@@ -28,9 +28,11 @@ Find a squad, get help, ask for features and see what's new.
 
 **Tracks your tasks.** Your map and your active tasks come from Tarkov's log files by themselves. Click a task or an exit and you get a route to it. There's a Kappa tracker too. **Bring this** lists the keys and items your tasks on that map need, so you don't forget them at home.
 
-**Puts a minimap over your game.** It stays centered on you and turns with you. Pick a corner, lock it in place, and make it see-through if you like.
+**Puts a minimap over your game.** It stays centered on you and turns with you. Pick a corner, lock it in place, make it see-through, and have it square or round. When your raid is over it goes away, and it comes back when the next one loads.
 
-<img src="screenshots/minimap.png" width="340" alt="The minimap, with a route, two exits and two friends">
+<img src="screenshots/minimap.png" width="340" alt="The minimap, with a route, two exits and two friends"> <img src="screenshots/minimap-round.png" width="300" alt="The round minimap, with the way you walked">
+
+**Remembers the way you walked.** Every screenshot adds a point to your path on the map, with the time. Click a point and you get the way back to it. **My path** turns it on or off.
 
 **Shows your friends.** One of you makes a code, the others type it in. You see each other on the map, and your friends' tasks stand in the list next to it, with their names. A task you share gets its own color. Right-click the map to **ping** a spot for them: Meet here, Enemy, Loot or Look here. Add someone to your **friends list** once, and after that you see when they're online and invite them to your map with one click. If you die, a skull shows them where you were last seen.
 
@@ -82,7 +84,7 @@ Find a squad, get help, ask for features and see what's new.
 
 ![Six of the looks. The one at the top right was made from a picture](screenshots/themes.png)
 
-**Lets you choose.** Don't want it to do something by itself? The switches are in Settings.
+**Lets you choose.** Don't want it to do something by itself? The switches are in Settings, in groups, with a search.
 
 ![The settings](screenshots/settings.png)
 
