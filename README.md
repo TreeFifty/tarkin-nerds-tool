@@ -16,6 +16,8 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 Find a squad, get help, ask for features and see what's new.
 
+![The app in action: your spot, a route, your friends, the minimap and a gun build](screenshots/demo.gif)
+
 ![Your position on Customs, with your tasks, your exits and a route to one of them](screenshots/map.png)
 
 ## What it does
