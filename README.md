@@ -30,7 +30,9 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 **Picks the best map.** It compares the open tasks of everyone you're playing with, or only yours, and tells you where you get the most done.
 
-![Two friends on the map, with the tasks you have in common in orange](screenshots/friends.png)
+![Two friends on the map, with pings, a skull where a friend died and the tasks you have in common in orange](screenshots/friends.png)
+
+![The Friends page, with who's online and the best map for everyone](screenshots/friends-page.png)
 
 **Tells you what to keep.** The keep list has every item your tasks and your hideout still need. Count what you have, and it tells you what's missing.
 
@@ -50,6 +52,10 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 **Builds your gun.** Pick any gun and get the parts for the lowest recoil, the best all-round build, the fastest handling or the best value, with the stats, the price and who sells each part. Every Gunsmith task has a list of parts that passes it, too. The builds are worked out from the game's own part data.
 
+![The best all-round build for the M4A1, with every part, its price and who sells it](screenshots/builds.png)
+
+![A build that passes a Gunsmith task](screenshots/gunsmith.png)
+
 ![The ammo chart](screenshots/ammo.png)
 
 **Remembers your own spots.** Right-click the map to pin a stash, loot or a danger spot. You can send your pins to friends.
@@ -64,9 +70,13 @@ Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
 **Gives you tips.** Over 100 short ones about money, fighting, staying alive and every map. You can turn them off.
 
-**Looks how you want.** Dark, light, any color, Christmas or New Year. Or make your own theme from a photo.
+**Looks how you want.** Dark, light, any color, Christmas or New Year, or the Tree's, Marlo and Shelby themes. Or make your own theme from a photo.
 
-![Four of the looks](screenshots/themes.png)
+![Six of the looks. The one at the top right was made from a picture](screenshots/themes.png)
+
+**Lets you choose.** Don't want it to do something by itself? The switches are in Settings.
+
+![The settings](screenshots/settings.png)
 
 ## Getting started
 
