@@ -93,6 +93,7 @@ For the minimap over the game, set Tarkov's screen mode to **Borderless**.
 
 - Your position is exact at the moment of a screenshot. Between screenshots the app can estimate it from your shared screen, but that's a rough guess.
 - Prices are as fresh as [tarkov.dev](https://tarkov.dev). The app checks for new ones every 2 minutes while the page is open.
+- Lots of screenshots piling up? A switch in Settings moves them to the Recycle Bin every time you close the app.
 - Loot alerts read the small item names off your shared screen, so they can miss one. Tarkov has to be in English.
 - Some networks block direct connections between friends. The app tells you when that happens.
 - The screenshots here show example data, with prices from October 2026.
