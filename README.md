@@ -12,6 +12,10 @@ A free, fan-made companion app for **Escape from Tarkov**. It shows where you ar
 
 Get **Tarkin-Nerds-Tool-Setup.exe** from the newest release and run it.
 
+### [💬 Join our Discord](https://discord.gg/H3chcuteDF)
+
+Find a squad, get help, ask for features and see what's new.
+
 ![Your position on Customs, with your tasks, your exits and a route to one of them](screenshots/map.png)
 
 ## What it does
@@ -116,7 +120,7 @@ For the minimap over the game, set Tarkov's screen mode to **Borderless**.
 
 ## Found a problem?
 
-Open an [issue](../../issues) and add a screenshot. Say which map you were on and what you expected.
+Tell us in the [Discord](https://discord.gg/H3chcuteDF), or open an [issue](../../issues) and add a screenshot. Say which map you were on and what you expected.
 
 ## Credits
 
