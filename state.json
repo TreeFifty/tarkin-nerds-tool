@@ -1,0 +1,179 @@
+{
+ "err": {},
+ "ch": {
+  "notes": "1588785274144559246",
+  "told": "1588785273129541763",
+  "staff": "1588785278171218011",
+  "news": "1588961819060605160"
+ },
+ "prices": 1798909872979,
+ "items": 5125,
+ "ammo": 1798907868266,
+ "token": true,
+ "seen": 1798907980063,
+ "guild": "1588781566711173182",
+ "msgT": 1798908418290,
+ "news": 1798302077,
+ "bossWeek": 2974,
+ "boss": {
+  "Factory": {
+   "Tagilla": [
+    35,
+    50
+   ]
+  },
+  "Customs": {
+   "Reshala": [
+    60,
+    75
+   ],
+   "Goons": [
+    20,
+    25
+   ],
+   "Partisan": [
+    25,
+    25
+   ],
+   "Cultists": [
+    20,
+    30
+   ]
+  },
+  "Woods": {
+   "Shturman": [
+    60,
+    75
+   ],
+   "Goons": [
+    20,
+    25
+   ],
+   "Partisan": [
+    25,
+    25
+   ],
+   "Cultists": [
+    20,
+    20
+   ]
+  },
+  "Lighthouse": {
+   "Zryachiy": [
+    100,
+    100
+   ],
+   "Goons": [
+    20,
+    30
+   ],
+   "Partisan": [
+    25,
+    25
+   ]
+  },
+  "Shoreline": {
+   "Sanitar": [
+    60,
+    75
+   ],
+   "Goons": [
+    20,
+    30
+   ],
+   "Partisan": [
+    25,
+    25
+   ],
+   "Cultists": [
+    17,
+    17
+   ]
+  },
+  "Reserve": {
+   "Glukhar": [
+    60,
+    60
+   ]
+  },
+  "Interchange": {
+   "Killa": [
+    60,
+    75
+   ],
+   "Tagilla": [
+    35,
+    50
+   ]
+  },
+  "Streets of Tarkov": {
+   "Kaban": [
+    60,
+    75
+   ],
+   "Kollontay": [
+    60,
+    75
+   ]
+  },
+  "Terminal": {
+   "Killa": [
+    20,
+    20
+   ],
+   "Glukhar": [
+    20,
+    20
+   ],
+   "Reshala": [
+    20,
+    20
+   ],
+   "Sanitar": [
+    20,
+    20
+   ],
+   "Tagilla": [
+    20,
+    20
+   ]
+  },
+  "The Labyrinth": {
+   "Shadow of Tagilla": [
+    100,
+    100
+   ]
+  },
+  "Icebreaker": {
+   "Goons": [
+    100,
+    100
+   ],
+   "Black Division": [
+    100,
+    100
+   ],
+   "The Wedge": [
+    100,
+    100
+   ]
+  },
+  "The Lab (Dark)": {
+   "The Wedge (Labs)": [
+    33,
+    100
+   ]
+  },
+  "End of the Line": {
+   "Povodyr": [
+    100,
+    100
+   ]
+  }
+ },
+ "notes": "1.9.1",
+ "issue": 0,
+ "dl": 0,
+ "mem": 0,
+ "dlNow": 6
+}
