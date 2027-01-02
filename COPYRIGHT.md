@@ -5,7 +5,7 @@
 You may download the app and use it for free. You may not, without written permission from TreeFifty:
 
 - upload it somewhere else, sell it, or share a changed version
-- remove or change the name, the TF logo or "Made by TreeFifty"
+- remove or change the name, the TN and TF logos or "Made by TreeFifty"
 - say that you made it
 
 The official copy is only at <https://github.com/TreeFifty/tarkin-nerds-tool>. Every update is signed, and the app refuses updates that TreeFifty didn't sign.

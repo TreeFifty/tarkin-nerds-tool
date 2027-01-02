@@ -1,3 +1,5 @@
+<img src="logo.png" alt="TN logo" width="120">
+
 # Tarkin Nerds Tool
 
 **Made by [TreeFifty](https://github.com/TreeFifty)**
